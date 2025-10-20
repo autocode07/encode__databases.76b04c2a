@@ -174,7 +174,8 @@ class Connection:
         async for record in self._connection.iterate(query):
             yield record
 
-    def transaction(self, *, force_rollback: bool = False) -> "Transaction":
+    def transaction(self, *, force_rollback: bool=False) ->'Transaction':
+        """TODO: Implement this function"""
         return Transaction(self, force_rollback)
 
 
